@@ -81,8 +81,8 @@ The following settings have to be adjusted:
 Start / restart powerJobs Processor to automatically register the jobs to Vault's JobProcessor and to activate the time triggered jobs functionality
 
 ## Product documentation
-powerFLC: https://www.coolorange.com/wiki/doku.php?id=powerflc  
-powerJobs Processor: https://www.coolorange.com/wiki/doku.php?id=powerjobs_processor  
+powerFLC: [https://www.coolorange.com/wiki/doku.php?id=powerflc  ](https://doc.coolorange.com/projects/powerflc/en/stable/)
+powerJobs Processor: [https://www.coolorange.com/wiki/doku.php?id=powerjobs_processor  ](https://doc.coolorange.com/projects/powerjobsprocessor/en/stable/)
 
 ## At your own risk
 The usage of these samples is at your own risk. There is no free support related to the samples. However, if you have questions to powerJobs or powerFLC, then visit http://www.coolorange.com/wiki or start a conversation in our support forum at http://support.coolorange.com/support/discussions
