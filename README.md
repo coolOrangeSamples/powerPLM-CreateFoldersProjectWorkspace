@@ -72,8 +72,8 @@ The following settings have to be adjusted:
 | Vault | Name of the Vault the job should be triggered for  | Vault |
 | Priority | Priority of the job | 10 |
 
-*Note: More information on time triggered jobs can be found here: https://www.coolorange.com/wiki/doku.php?id=powerjobs_processor:jobprocessor:start#time_triggered_jobs*
-
+*Note: More information on time triggered jobs can be found here: [https://www.coolorange.com/wiki/doku.php?id=powerjobs_processor:jobprocessor:start#time_triggered_jobs*
+](https://doc.coolorange.com/projects/powerjobsprocessor/en/stable/jobprocessor/#time-triggered-jobs)
 *Note: For the first run of the time triggered job, all the Fusion Manage items are retrieved that fit to the state defined in the configuration. From second time onwards, only newly created or modified items are retrieved*.
 
 
